@@ -1,0 +1,13 @@
+# Folder output & cache Python
+eda_outputs/
+eda_restaurant_outputs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# File dataset besar & dokumen lisensi
+yelp_academic_dataset_*.json
+yelp_merged_all.csv
+Restaurant reviews.csv
+Dataset_User_Agreement.pdf
+yelp_dataset_asli
